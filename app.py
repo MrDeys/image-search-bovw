@@ -39,11 +39,10 @@ def main():
         return
 
     k = st.sidebar.slider("Количество похожих изображений (K)", min_value=1, max_value=20, value=6)
-    st.sidebar.info(f"Изображений в базе: {len(df)}\n\nКластеров K-Means: {kmeans.n_clusters}")
 
     uploaded_file = st.file_uploader(
         "Выберите изображение...",
-        type=["png", "jpg", "jpeg", "webp", "tiff"]
+        type=["png", "jpg", "jpeg"]
     )
 
     if uploaded_file is not None:
